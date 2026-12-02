@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
 
   spec.homepage = "https://github.com/dreeven-oss/rspec-xlsx_matchers"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.2"
+  spec.required_ruby_version = ">= 3.3"
 
   # spec.metadata["allowed_push_host"] = "TODO: Set to your gem server 'https://example.com'"
 
